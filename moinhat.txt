@@ -1,6 +1,11 @@
-9
-AvatarTool-9.exe
-1484211
-f755c080cc58c8479ce999c4fa21a0a759174bfd65edd247daf884807062ff4d
-Tìm NPC: thêm ô Tìm theo tool. Các tài khoản cùng máy chủ, cùng tích ô này và cùng đang tìm NPC thì ai thấy trước báo map và khu cho tài khoản khác qua.
-Khu được báo đã đầy thì bỏ qua, có tài khoản khác báo khu khác thì qua khu đó. NPC đi mất thì về tìm tiếp ở map đã cài.
+10
+AvatarTool-10.exe
+1510200
+605aa23f1e1d5d565288cf3409f8934cf9033a72f48248f790cb4d8da53f5d4c
+Thêm thẻ Cài đặt: tự đăng nhập khi mở tool, chế độ sáng tối, ẩn hiện cột, nhật ký, version và nút Giới thiệu.
+Nhật ký riêng từng tài khoản: mua bán gì, cộng trừ bao nhiêu xu, còn bao nhiêu xu. Giữ 7 ngày.
+Câu cá: thêm ô Tìm khu có chỗ câu trống. Sửa lỗi hết chỗ ngồi mà cứ đứng mãi 1 khu, hết chỗ chỉ chờ 3 giây.
+Tìm NPC: khu đầy thì đi tiếp ngay.
+Tự bỏ kim cương xanh: xóa hết kim cương xanh trong rương, có hỏi lại trước khi xóa.
+Cột Lượng đổi thành Rương (ô đã dùng / tổng số ô). Nút Mở rương mở rương thật của game.
+Thêm đồng hồ giờ Việt Nam, giờ hẹn Tìm NPC cũng tính theo giờ Việt Nam.
