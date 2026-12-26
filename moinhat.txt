@@ -1,7 +1,9 @@
-11
-AvatarTool-11.exe
-1510835
-a933171db609823c477adf5f6d5dbf7c183c480626f7774346655cd3cc670c71
-Sửa lỗi bán đá: đứng lì ngoài map, cứ báo khu đầy. Giờ vào map Mua sắm trước rồi mới tìm khu bán, khu đầy thì thử khu khác ngay.
-Đi bán ngay: đang chạy auto nào bấm cũng đi luôn, bán xong quay lại auto đó. Đang dở ván kim cương thì bỏ ván.
-File loi.txt không còn ghi lỗi thiếu đồ trang trí của khu.
+12
+AvatarTool-12.exe
+1512708
+9cf674b30e75291eec728fb0657010c03bd0c1912a222a23fc7d34a41805b6f1
+Kim cương: rương đầy là đi bán, đếm theo số ô nên không còn bị sót. Bật auto là kiểm tra rương ngay.
+Chuyển khu, chờ khu: không chỗ nào quá 5 giây.
+Đăng nhập lỗi thì cứ 16 giây vào lại 1 lần, không bỏ. Muốn chơi trên điện thoại thì bấm Thoát tài khoản đó trước.
+Bỏ kim cương xanh không hỏi lại nữa, tích là xóa luôn.
+Nhật ký bấm nút mới hiện. Mở lại tool hoặc cập nhật thì về đúng tài khoản đang xem.
