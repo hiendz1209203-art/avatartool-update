@@ -1,7 +1,6 @@
-8
-AvatarTool-8.exe
-1479559
-4236f490c35293ba19830f0b14dde1c30823fee739add69b4222b4f56416fc30
-Sửa lỗi câu cá bị kẹt, quăng cần mãi không ra cá.
-Ảnh nông trại hỏng thì tự tải lại, màn hình không bị vẽ dở.
-File loi.txt gọn hơn, có ngày giờ và tên tài khoản.
+9
+AvatarTool-9.exe
+1484211
+f755c080cc58c8479ce999c4fa21a0a759174bfd65edd247daf884807062ff4d
+Tìm NPC: thêm ô Tìm theo tool. Các tài khoản cùng máy chủ, cùng tích ô này và cùng đang tìm NPC thì ai thấy trước báo map và khu cho tài khoản khác qua.
+Khu được báo đã đầy thì bỏ qua, có tài khoản khác báo khu khác thì qua khu đó. NPC đi mất thì về tìm tiếp ở map đã cài.
