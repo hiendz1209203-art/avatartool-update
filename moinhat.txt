@@ -1,6 +1,5 @@
-5
-AvatarTool-5.exe
-1451600
-101611ecda263e1697983254e66d268e197a6e5d8952db679a587cdd26ca3f5f
-Hiện số dạng version 1.0.5.
-Tìm NPC bấm Bật chạy độc lập như cũ, đủ quà chuyển sang Câu cá hoặc Kim cương. Đặt giờ chỉ là phần chạy kèm.
+6
+AvatarTool-6.exe
+1452121
+20f0112458a13b3067a6f8a1e444109499c30220db2d7ed08148f3744e440dda
+Có version mới là thấy trong khoảng 30 giây, không cần mở lại tool.
