@@ -1,8 +1,7 @@
-7
-AvatarTool-7.exe
-1475339
-fca8a80bfba5634857f84c4d6d5d6bac3f3ae7f6457bec2bb318424be3c7562e
-Câu cá: tự bỏ kim cương xanh, chọn khu câu, auto chat.
-Kim cương: nút Đi bán ngay, auto chat.
-Treo farm: trồng, nấu theo sự kiện. Anh Việt: đúng đủ số câu thì chuyển auto.
-Nút Mở rương. Đăng nhập khi mở tool. Đăng nhập lại đúng số giây server báo.
+8
+AvatarTool-8.exe
+1479559
+4236f490c35293ba19830f0b14dde1c30823fee739add69b4222b4f56416fc30
+Sửa lỗi câu cá bị kẹt, quăng cần mãi không ra cá.
+Ảnh nông trại hỏng thì tự tải lại, màn hình không bị vẽ dở.
+File loi.txt gọn hơn, có ngày giờ và tên tài khoản.
