@@ -1,11 +1,7 @@
-10
-AvatarTool-10.exe
-1510200
-605aa23f1e1d5d565288cf3409f8934cf9033a72f48248f790cb4d8da53f5d4c
-Thêm thẻ Cài đặt: tự đăng nhập khi mở tool, chế độ sáng tối, ẩn hiện cột, nhật ký, version và nút Giới thiệu.
-Nhật ký riêng từng tài khoản: mua bán gì, cộng trừ bao nhiêu xu, còn bao nhiêu xu. Giữ 7 ngày.
-Câu cá: thêm ô Tìm khu có chỗ câu trống. Sửa lỗi hết chỗ ngồi mà cứ đứng mãi 1 khu, hết chỗ chỉ chờ 3 giây.
-Tìm NPC: khu đầy thì đi tiếp ngay.
-Tự bỏ kim cương xanh: xóa hết kim cương xanh trong rương, có hỏi lại trước khi xóa.
-Cột Lượng đổi thành Rương (ô đã dùng / tổng số ô). Nút Mở rương mở rương thật của game.
-Thêm đồng hồ giờ Việt Nam, giờ hẹn Tìm NPC cũng tính theo giờ Việt Nam.
+11
+AvatarTool-11.exe
+1510835
+a933171db609823c477adf5f6d5dbf7c183c480626f7774346655cd3cc670c71
+Sửa lỗi bán đá: đứng lì ngoài map, cứ báo khu đầy. Giờ vào map Mua sắm trước rồi mới tìm khu bán, khu đầy thì thử khu khác ngay.
+Đi bán ngay: đang chạy auto nào bấm cũng đi luôn, bán xong quay lại auto đó. Đang dở ván kim cương thì bỏ ván.
+File loi.txt không còn ghi lỗi thiếu đồ trang trí của khu.
