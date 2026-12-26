@@ -1,9 +1,9 @@
-12
-AvatarTool-12.exe
-1512708
-9cf674b30e75291eec728fb0657010c03bd0c1912a222a23fc7d34a41805b6f1
-Kim cương: rương đầy là đi bán, đếm theo số ô nên không còn bị sót. Bật auto là kiểm tra rương ngay.
-Chuyển khu, chờ khu: không chỗ nào quá 5 giây.
-Đăng nhập lỗi thì cứ 16 giây vào lại 1 lần, không bỏ. Muốn chơi trên điện thoại thì bấm Thoát tài khoản đó trước.
-Bỏ kim cương xanh không hỏi lại nữa, tích là xóa luôn.
-Nhật ký bấm nút mới hiện. Mở lại tool hoặc cập nhật thì về đúng tài khoản đang xem.
+13
+AvatarTool-13.exe
+1526174
+ad16ebf304f9e5eddf4b27fa834a72e42f4d95d90abb5a2a0d88238038972a7e
+Thêm Auto Treo khu ở thẻ Auto khác: chọn map, nhập khu, có auto chat.
+Cài đặt: ẩn tên tài khoản, ẩn hiện thông tin trong game, chỉnh cỡ màn Xem nhiều.
+Nút Xem Game xanh đỏ thay ô Xem màn hình. Nút Update màu xanh. Thêm và Thêm nhiều gộp vào 1 nút.
+Dọn menu trong game, chỉ còn Thoát điều khiển. Bỏ bớt ghi chú, rê chuột vào ô mới hiện.
+Auto chat mặc định 5000 ms.
