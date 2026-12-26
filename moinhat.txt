@@ -1,0 +1,7 @@
+4
+AvatarTool-4.exe
+1451379
+d7243c08acb04c39a71398189519eb3510ab587c8b036d31ef3465dee005f5bc
+Thêm thẻ Tìm NPC: đặt giờ và số phút, tới giờ tự đi tìm NPC, xong chạy lại auto cũ.
+Tìm NPC có delay chuyển khu (ms).
+Có bản mới thì nút Update nhấp nháy trắng đỏ, 10 phút hỏi bản mới 1 lần.
