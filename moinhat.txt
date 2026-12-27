@@ -1,6 +1,5 @@
-21
-AvatarTool-21.exe
-1491866
-238dc41c7be15e4bea3fb03aa0ff5d8230a26a7b349272f2ac0e4ad0ee78038f
-Sửa nút chọn chức năng không sáng xanh ở bản làm rối.
-Màn nhập key báo "Server đang bảo trì" khi không kết nối được server.
+22
+AvatarTool-22.exe
+1491738
+c59f68fc37e2d063161f2b2c51985d8dd889993cfd9af38a892cd72b38e42ca8
+Bỏ giới hạn số nick treo cùng lúc.
