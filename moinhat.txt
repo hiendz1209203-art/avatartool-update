@@ -1,5 +1,5 @@
-22
-AvatarTool-22.exe
-1491738
-c59f68fc37e2d063161f2b2c51985d8dd889993cfd9af38a892cd72b38e42ca8
-Bỏ giới hạn số nick treo cùng lúc.
+23
+AvatarTool-23.exe
+1519357
+03fefc4d49dbb217f8d99f168a0f0a2212667970a73c8373431c22125b548e19
+Cập nhật và sửa lỗi.
