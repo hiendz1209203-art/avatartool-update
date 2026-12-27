@@ -1,7 +1,7 @@
-18
-AvatarTool-18.exe
-1562493
-1b81c4cd61b0292498fa6cf67d3d445ee3dc5527eb5186fe2bdc888b27c9eb5c
-Trồng, nấu theo sự kiện: mua thêm vật nuôi theo danh sách bên thẻ Sự kiện, con bán bằng lượng cũng mua.
-Các ô không dùng khi theo sự kiện được khoá và mờ đi.
-Ô Vật nuôi có nút Chọn..., hiện tên và giá xu, lượng.
+19
+AvatarTool-19.exe
+1573037
+bcd836cbcdec84e115a99754a654943e23531ba653aa237f11a3440de9398692
+Farm thông minh: tự căn giờ cây chín, vật nuôi lớn và ra sản phẩm, tới giờ là bỏ việc đang làm về thu rồi làm tiếp.
+Giờ chín lưu ra file farm.txt, tắt tool mở lại vẫn nhớ.
+Theo sự kiện: phá cây và bán vật nuôi không có trong danh sách, dư thì bớt, thiếu thì mua.
