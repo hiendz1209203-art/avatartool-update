@@ -1,7 +1,6 @@
-19
-AvatarTool-19.exe
-1573037
-bcd836cbcdec84e115a99754a654943e23531ba653aa237f11a3440de9398692
-Farm thông minh: tự căn giờ cây chín, vật nuôi lớn và ra sản phẩm, tới giờ là bỏ việc đang làm về thu rồi làm tiếp.
-Giờ chín lưu ra file farm.txt, tắt tool mở lại vẫn nhớ.
-Theo sự kiện: phá cây và bán vật nuôi không có trong danh sách, dư thì bớt, thiếu thì mua.
+21
+AvatarTool-21.exe
+1491866
+238dc41c7be15e4bea3fb03aa0ff5d8230a26a7b349272f2ac0e4ad0ee78038f
+Sửa nút chọn chức năng không sáng xanh ở bản làm rối.
+Màn nhập key báo "Server đang bảo trì" khi không kết nối được server.
