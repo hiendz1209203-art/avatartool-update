@@ -1,9 +1,9 @@
-14
-AvatarTool-14.exe
-1531149
-14ff7677d72faddc1e7ccce67a2fcc3b4fd91ec4c9633ddbd66cba401c94f714
-Sửa Chép từ...: chỉ chép thẻ đang mở, không còn làm mất cài đặt câu cá và các thẻ khác.
-Nick đang câu cá lúc tắt tool hoặc cập nhật thì mở lại tự câu tiếp. Chưa câu được thì thử lại 3 lần và ghi rõ lý do.
-Bật và Tắt auto gộp 1 nút xanh đỏ, Đăng nhập và Đăng xuất gộp 1 nút.
-Bỏ bảng hỏi rườm rà, thông báo hiện ở khung dưới, có nút Hoàn tác.
-Sửa mở tool ở chế độ tối bị trắng một phần. Icon mới.
+15
+AvatarTool-15.exe
+1557277
+9bb5290f923f6c40e56aa8c64848503ba7abb6e47b95f0e1f2c43ae84e74c751
+Giao diện mới: nút bo góc có icon, màu xanh dương, cài đặt gom thành từng khung, bảng tài khoản thoáng hơn.
+Chấm màu đầu dòng: xanh đang chạy, vàng đang xử lý, đỏ đã dừng.
+Canh kẹt: câu cá, kim cương, farm, treo khu bị đứng thì tự bật lại auto, chưa được thì tự đăng nhập lại.
+Tự lưu báo lỗi kèm ảnh màn game, xem ở thẻ Cài đặt, mục Lỗi gần đây.
+Bán đá: ghi rõ đang đợi server mua đá bao nhiêu phút.
