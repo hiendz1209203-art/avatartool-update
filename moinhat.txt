@@ -1,9 +1,8 @@
-15
-AvatarTool-15.exe
-1557277
-9bb5290f923f6c40e56aa8c64848503ba7abb6e47b95f0e1f2c43ae84e74c751
-Giao diện mới: nút bo góc có icon, màu xanh dương, cài đặt gom thành từng khung, bảng tài khoản thoáng hơn.
-Chấm màu đầu dòng: xanh đang chạy, vàng đang xử lý, đỏ đã dừng.
-Canh kẹt: câu cá, kim cương, farm, treo khu bị đứng thì tự bật lại auto, chưa được thì tự đăng nhập lại.
-Tự lưu báo lỗi kèm ảnh màn game, xem ở thẻ Cài đặt, mục Lỗi gần đây.
-Bán đá: ghi rõ đang đợi server mua đá bao nhiêu phút.
+16
+AvatarTool-16.exe
+1558902
+bc6a4c983e1013f82068d116f756b15426e275d38845769eb53b23448927bad1
+Bảng tài khoản có đường kẻ cột màu đỏ.
+Sửa tên thẻ Treo farm bị che khi cửa sổ hẹp.
+Thẻ Cài đặt: version luôn nằm trên cùng.
+Bỏ tự bật lại auto và tự đăng nhập lại khi kẹt, chỉ ghi nhật ký và lưu báo lỗi khi đáng ngờ.
