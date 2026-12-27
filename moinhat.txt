@@ -1,8 +1,5 @@
-16
-AvatarTool-16.exe
-1558902
-bc6a4c983e1013f82068d116f756b15426e275d38845769eb53b23448927bad1
-Bảng tài khoản có đường kẻ cột màu đỏ.
-Sửa tên thẻ Treo farm bị che khi cửa sổ hẹp.
-Thẻ Cài đặt: version luôn nằm trên cùng.
-Bỏ tự bật lại auto và tự đăng nhập lại khi kẹt, chỉ ghi nhật ký và lưu báo lỗi khi đáng ngờ.
+17
+AvatarTool-17.exe
+1559567
+97b60fe109642be67b4573b4d7958bdfc934a576d0600d5e86f1586dc3baaca0
+Bảng tài khoản kẻ ô đủ dọc, ngang và viền quanh: chế độ sáng màu đen, chế độ tối màu trắng.
