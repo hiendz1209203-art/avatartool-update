@@ -1,9 +1,9 @@
-13
-AvatarTool-13.exe
-1526174
-ad16ebf304f9e5eddf4b27fa834a72e42f4d95d90abb5a2a0d88238038972a7e
-Thêm Auto Treo khu ở thẻ Auto khác: chọn map, nhập khu, có auto chat.
-Cài đặt: ẩn tên tài khoản, ẩn hiện thông tin trong game, chỉnh cỡ màn Xem nhiều.
-Nút Xem Game xanh đỏ thay ô Xem màn hình. Nút Update màu xanh. Thêm và Thêm nhiều gộp vào 1 nút.
-Dọn menu trong game, chỉ còn Thoát điều khiển. Bỏ bớt ghi chú, rê chuột vào ô mới hiện.
-Auto chat mặc định 5000 ms.
+14
+AvatarTool-14.exe
+1531149
+14ff7677d72faddc1e7ccce67a2fcc3b4fd91ec4c9633ddbd66cba401c94f714
+Sửa Chép từ...: chỉ chép thẻ đang mở, không còn làm mất cài đặt câu cá và các thẻ khác.
+Nick đang câu cá lúc tắt tool hoặc cập nhật thì mở lại tự câu tiếp. Chưa câu được thì thử lại 3 lần và ghi rõ lý do.
+Bật và Tắt auto gộp 1 nút xanh đỏ, Đăng nhập và Đăng xuất gộp 1 nút.
+Bỏ bảng hỏi rườm rà, thông báo hiện ở khung dưới, có nút Hoàn tác.
+Sửa mở tool ở chế độ tối bị trắng một phần. Icon mới.
