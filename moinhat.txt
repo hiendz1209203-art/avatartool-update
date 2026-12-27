@@ -1,5 +1,7 @@
-17
-AvatarTool-17.exe
-1559567
-97b60fe109642be67b4573b4d7958bdfc934a576d0600d5e86f1586dc3baaca0
-Bảng tài khoản kẻ ô đủ dọc, ngang và viền quanh: chế độ sáng màu đen, chế độ tối màu trắng.
+18
+AvatarTool-18.exe
+1562493
+1b81c4cd61b0292498fa6cf67d3d445ee3dc5527eb5186fe2bdc888b27c9eb5c
+Trồng, nấu theo sự kiện: mua thêm vật nuôi theo danh sách bên thẻ Sự kiện, con bán bằng lượng cũng mua.
+Các ô không dùng khi theo sự kiện được khoá và mờ đi.
+Ô Vật nuôi có nút Chọn..., hiện tên và giá xu, lượng.
